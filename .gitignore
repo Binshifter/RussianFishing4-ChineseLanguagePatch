@@ -1,0 +1,6 @@
+# 补丁包通过 GitHub Releases 分发，不再入库
+*.zip
+
+# 本地环境与 IDE
+.venv/
+.idea/
